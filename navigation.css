@@ -1,0 +1,64 @@
+nav details {
+  position: relative;
+}
+
+nav summary {
+  color: var(--blanco);
+  padding: 16px 22px;
+  font-family: sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  list-style: none;
+  transition: background 0.2s;
+}
+
+nav summary::-webkit-details-marker {
+  display: none;
+}
+
+nav details:hover summary,
+nav details[open] summary,
+nav details.activo summary {
+  background: var(--negro);
+}
+
+nav .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  background: var(--verde);
+  z-index: 10;
+  border-bottom: 3px solid var(--negro);
+}
+
+nav details[open] .submenu {
+  display: block;
+}
+
+nav .submenu a {
+  display: block;
+  white-space: nowrap;
+}
+
+nav a:focus-visible,
+nav summary:focus-visible {
+  outline: 2px solid var(--blanco);
+  outline-offset: -4px;
+}
+
+@media (max-width: 800px) {
+  nav summary {
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+
+  nav .submenu {
+    position: static;
+    min-width: 0;
+    border-bottom: 0;
+  }
+}

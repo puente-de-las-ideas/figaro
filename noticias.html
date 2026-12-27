@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noticias — FIGARÓ</title>
+<meta name="description" content="Noticias nacionales e internacionales en FIGARÓ, presentadas con contexto y una mirada crítica.">
+<meta name="author" content="Juan Ernesto Carlos">
+<meta name="theme-color" content="#1B3A2F">
+<link rel="icon" href="favicon.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="favicon.jpg">
+<link rel="canonical" href="https://ccfigaro.github.io/figaro/noticias.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FIGARÓ">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Noticias — FIGARÓ">
+<meta property="og:description" content="Noticias nacionales e internacionales con contexto y una mirada crítica.">
+<meta property="og:url" content="https://ccfigaro.github.io/figaro/noticias.html">
+<meta property="og:image" content="https://ccfigaro.github.io/figaro/mi-foto.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="navigation.css">
+<style>
+  :root {
+    --verde: #1B3A2F; --verde-cl: #2C5A47;
+    --negro: #0A0A0A; --blanco: #FFFFFF;
+    --crema: #F5F3EE; --gris: #6B6B6B; --gris-cl: #E0E0E0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: var(--crema); color: var(--negro); line-height: 1.6;
+  }
+  header {
+    background: var(--negro); color: var(--blanco);
+    padding: 24px 40px; display: flex; align-items: center; gap: 20px;
+  }
+  .foto-perfil {
+    width: 68px; height: 68px; border-radius: 50%;
+    object-fit: cover; border: 2px solid var(--verde-cl); flex-shrink: 0;
+  }
+  .titulo-blog {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 42px; letter-spacing: 4px; font-weight: 700;
+  }
+  .titulo-blog span { color: var(--verde-cl); }
+  nav {
+    background: var(--verde); padding: 0 40px;
+    display: flex; flex-wrap: wrap; border-bottom: 3px solid var(--negro);
+  }
+  nav a {
+    color: var(--blanco); text-decoration: none; padding: 16px 22px;
+    font-family: sans-serif; font-size: 14px; letter-spacing: 2px;
+    text-transform: uppercase; transition: background 0.2s;
+  }
+  nav a:hover, nav a.activo { background: var(--negro); }
+  .contenedor { max-width: 1000px; margin: 0 auto; padding: 0 40px; }
+  .titulo-seccion {
+    background: var(--blanco); padding: 40px 44px;
+    border-top: 4px solid var(--negro);
+    border-bottom: 1px solid var(--gris-cl); margin: 48px 0 34px;
+  }
+  .titulo-seccion .prefijo {
+    font-family: sans-serif; font-size: 11px; letter-spacing: 4px;
+    text-transform: uppercase; color: var(--verde-cl); margin-bottom: 12px;
+  }
+  .titulo-seccion h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 40px; line-height: 1.2; margin-bottom: 10px;
+  }
+  .titulo-seccion p { color: var(--gris); font-size: 16px; max-width: 760px; }
+  .categorias { display: grid; gap: 28px; margin-bottom: 60px; }
+  .categoria {
+    background: var(--blanco); padding: 30px 34px;
+    border-left: 5px solid var(--verde); scroll-margin-top: 24px;
+  }
+  .categoria h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px; line-height: 1.25; margin-bottom: 12px;
+  }
+  .categoria p { color: #444; }
+  .aviso {
+    margin-top: 22px; padding: 18px 20px;
+    border-top: 1px solid var(--gris-cl); color: var(--gris);
+  }
+  footer {
+    background: var(--negro); color: var(--blanco);
+    text-align: center; padding: 36px 20px; margin-top: 60px;
+  }
+  .redes {
+    display: flex; justify-content: center; gap: 22px;
+    margin-bottom: 20px; flex-wrap: wrap;
+  }
+  .redes a {
+    color: var(--blanco); text-decoration: none;
+    font-family: sans-serif; font-size: 13px; letter-spacing: 2px;
+    text-transform: uppercase; border: 1px solid var(--verde-cl);
+    padding: 8px 16px; transition: background 0.2s;
+  }
+  .redes a:hover { background: var(--verde); }
+  footer .copy {
+    font-size: 13px; color: #999;
+    font-family: sans-serif; letter-spacing: 1px;
+  }
+  @media (max-width: 800px) {
+    header { padding: 20px; gap: 14px; }
+    .foto-perfil { width: 54px; height: 54px; }
+    .titulo-blog { font-size: 30px; letter-spacing: 2px; }
+    nav { padding: 0 10px; }
+    nav a { padding: 12px 14px; font-size: 12px; }
+    .contenedor { padding: 0 20px; }
+    .titulo-seccion { padding: 32px 24px; margin: 28px 0; }
+    .titulo-seccion h1 { font-size: 30px; }
+    .categoria { padding: 24px 22px; }
+    .categoria h2 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="mi-foto.jpg" alt="Retrato de Juan Ernesto Carlos" class="foto-perfil">
+  <p class="titulo-blog">FIGAR<span>Ó</span></p>
+</header>
+
+<nav aria-label="Navegación principal">
+  <a href="index.html">Inicio</a>
+  <details class="activo">
+    <summary>Noticias</summary>
+    <div class="submenu">
+      <a href="#nacionales">Nacionales</a>
+      <a href="#internacionales">Internacionales</a>
+    </div>
+  </details>
+  <a href="analisis.html">Análisis sociopolítico</a>
+  <a href="video.html">Video</a>
+  <a href="sobre-mi.html">Sobre el autor</a>
+</nav>
+
+<main class="contenedor">
+  <section class="titulo-seccion">
+    <p class="prefijo">Actualidad con contexto</p>
+    <h1>Noticias</h1>
+    <p>Información nacional e internacional organizada por temas y presentada con atención al contexto social y político.</p>
+  </section>
+
+  <div class="categorias">
+    <section class="categoria" id="nacionales">
+      <h2>Noticias nacionales</h2>
+      <p>Actualidad de la República Dominicana y temas de interés nacional.</p>
+      <p class="aviso">Estamos preparando esta sección. Próximamente encontrarás aquí noticias nacionales con contexto y fuentes.</p>
+    </section>
+
+    <section class="categoria" id="internacionales">
+      <h2>Noticias internacionales</h2>
+      <p>Hechos y procesos de la actualidad internacional y su impacto social.</p>
+      <p class="aviso">Estamos preparando esta sección. Próximamente encontrarás aquí noticias internacionales con contexto y fuentes.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="redes">
+    <a href="https://www.youtube.com/@Burrolom" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://instagram.com/WFIGARO" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://x.com/Burrolom" target="_blank" rel="noopener">X</a>
+    <a href="https://facebook.com/CcFigaro" target="_blank" rel="noopener">Facebook</a>
+  </div>
+  <p class="copy">© 2026 FIGARÓ — Todos los derechos reservados</p>
+</footer>
+</body>
+</html>
